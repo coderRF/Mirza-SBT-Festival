@@ -1,0 +1,51 @@
+mirza-ecosystem/
+├── .env
+├── .env.example
+├── .gitignore
+├── package.json
+├── README.md
+├── index.html
+├── styles/
+│   ├── main.css
+│   ├── animations.css
+│   └── responsive.css
+├── js/
+│   ├── main.js
+│   ├── wallet.js
+│   ├── animations.js
+│   ├── newsletter.js
+│   └── menu.js
+├── contracts/
+│   ├── MIRZA.sol
+│   ├── MIRZASBT.sol
+│   └── hardhat.config.js
+├── typescript/
+│   ├── types.ts
+│   ├── utils.ts
+│   └── tsconfig.json
+├── nextjs/
+│   ├── package.json
+│   ├── next.config.js
+│   ├── .env.local
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   └── globals.css
+│   └── components/
+│       ├── WalletConnect.tsx
+│       ├── Newsletter.tsx
+│       └── Menu.tsx
+├── react/
+│   ├── package.json
+│   ├── src/
+│   │   ├── App.tsx
+│   │   ├── main.tsx
+│   │   └── components/
+│   └── public/
+├── config/
+│   ├── constants.js
+│   ├── networks.js
+│   └── contracts.js
+└── public/
+    ├── images/
+    └── favicon.ico
